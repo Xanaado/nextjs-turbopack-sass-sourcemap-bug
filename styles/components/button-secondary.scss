@@ -1,11 +1,11 @@
-// Button component styles
-.button {
+// Secondary button styles
+.button-secondary {
   display: inline-block;
   padding: 12px 24px;
   font-size: 16px;
   font-weight: 600;
   color: white;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
   border: none;
   border-radius: 8px;
   cursor: pointer;
@@ -20,9 +20,5 @@
   &:active {
     transform: translateY(0);
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  }
-
-  &--secondary {
-    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
   }
 }

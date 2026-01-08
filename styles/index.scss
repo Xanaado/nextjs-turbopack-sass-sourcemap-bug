@@ -1,6 +1,10 @@
 // Main stylesheet - imports all components using @use
-@use './components/button';
+@use './components/empty-file';
 @use './components/header';
+@use './components/button-primary';
+@use './components/button-secondary';
+@use './components/button-success';
+@use './components/button-danger';
 
 // Global styles
 * {

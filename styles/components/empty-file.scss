@@ -1,0 +1,8 @@
+// Empty file to demonstrate the bug
+// This file contains NO actual button or header styles
+// Yet ALL source maps point here because it's the first @use import
+
+.empty-placeholder {
+  // This class is never used, just here to make the file valid
+  display: none;
+}
